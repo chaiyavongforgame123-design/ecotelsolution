@@ -1,0 +1,14 @@
+# Netlify build configuration for this Next.js app.
+#
+# Explicitly declares the Next.js build + runtime so App Router route handlers
+# and SSR deploy as serverless functions. Without this, Netlify may skip the
+# Next build and publish an empty site (fast "deploy" -> 404 on every route).
+#
+# NOTE: do NOT add @netlify/plugin-nextjs to package.json — Netlify installs and
+# auto-updates it from the build image via the plugins block below.
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"

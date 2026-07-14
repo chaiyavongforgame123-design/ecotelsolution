@@ -1,6 +1,5 @@
 import { company } from "@/lib/company";
-
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+import { SITE_URL } from "@/lib/site";
 
 /** Organization / LocalBusiness structured data for richer search results. */
 export function JsonLd() {
