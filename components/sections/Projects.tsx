@@ -33,7 +33,6 @@ export function Projects() {
 
   const allLabel = lang === "th" ? "ทั้งหมด" : "All";
   const photos = (n: number) => (lang === "th" ? `${n} รูป` : `${n} photo${n === 1 ? "" : "s"}`);
-  const viewLabel = lang === "th" ? "ดูอัลบั้ม" : "View album";
 
   const chip = (active: boolean): React.CSSProperties =>
     active
@@ -80,53 +79,26 @@ export function Projects() {
           <p className="font-mono" style={{ color: "#7a879f", fontSize: 14 }}>{lang === "th" ? "ยังไม่มีอัลบั้มในหมวดนี้" : "No albums in this category yet."}</p>
         ) : (
           <div className="grid gap-[clamp(14px,1.6vw,20px)]" style={{ gridTemplateColumns: "repeat(auto-fit,minmax(min(280px,100%),1fr))" }}>
-            {list.map((a, idx) => {
-              const featured = cat === "all" && idx === 0;
-              if (featured) {
-                return (
-                  <button key={a.id} type="button" onClick={() => setOpen(a)} data-reveal className="card-proj-lg flex flex-wrap overflow-hidden text-left cursor-pointer" style={{ gridColumn: "span 2", borderRadius: 16, background: "#fff" }}>
-                    <div className="relative min-w-0" style={{ flex: "1 1 250px" }}>
-                      <Cover album={a} sizes="(max-width:780px) 100vw, 600px" minHeight="clamp(220px,22vw,280px)" />
-                      <span className="absolute inline-flex items-center gap-[6px] font-mono text-white" style={{ top: 14, left: 14, background: "rgba(8,18,42,.72)", backdropFilter: "blur(8px)", WebkitBackdropFilter: "blur(8px)", fontSize: 11, letterSpacing: ".04em", padding: "5px 11px", borderRadius: 8 }}>
-                        <span style={{ width: 6, height: 6, borderRadius: "50%", background: "#2bc9ff" }} />
-                        {categoryLabel(a.category, lang)}
-                      </span>
-                      {countBadge(a.images.length)}
-                    </div>
-                    <div className="min-w-0 flex flex-col justify-center" style={{ flex: "1 1 250px", padding: "clamp(24px,2.8vw,38px)" }}>
-                      <div className="font-mono" style={{ fontSize: 11, letterSpacing: ".18em", textTransform: "uppercase", color: "#2d6bff" }}>FEATURED · 01</div>
-                      <h3 className="font-heading font-bold mt-[14px]" style={{ fontSize: "clamp(22px,2.8vw,32px)", lineHeight: 1.12, letterSpacing: "-.02em", color: "#0a1633" }}>{a.title[lang]}</h3>
-                      <p className="mt-3" style={{ fontSize: "14.5px", color: "#5a667e", lineHeight: 1.6 }}>{a.meta[lang]}</p>
-                      <span className="inline-flex items-center gap-[7px] font-semibold mt-5" style={{ fontSize: 14, color: "#2d6bff" }}>
-                        <Icon name="collections" style={{ fontSize: 18 }} />
-                        {photos(a.images.length)} · {viewLabel}
-                        <Icon name="arrow_forward" style={{ fontSize: 17 }} />
-                      </span>
-                    </div>
-                  </button>
-                );
-              }
-              return (
-                <button key={a.id} type="button" onClick={() => setOpen(a)} data-reveal className="card-proj overflow-hidden text-left cursor-pointer group" style={{ borderRadius: 14, background: "#fff" }}>
-                  <div className="relative" style={{ height: "clamp(166px,18vw,194px)" }}>
-                    <Cover album={a} sizes="(max-width:780px) 100vw, 300px" minHeight="clamp(166px,18vw,194px)" />
-                    <span className="absolute inline-flex items-center gap-[6px] font-mono text-white" style={{ top: 11, left: 11, background: "rgba(8,18,42,.72)", backdropFilter: "blur(8px)", WebkitBackdropFilter: "blur(8px)", fontSize: "10.5px", letterSpacing: ".04em", padding: "5px 10px", borderRadius: 8 }}>
-                      <span style={{ width: 5, height: 5, borderRadius: "50%", background: "#2bc9ff" }} />
-                      {categoryLabel(a.category, lang)}
-                    </span>
-                    {countBadge(a.images.length)}
-                  </div>
-                  <div style={{ padding: "16px 18px 20px" }}>
-                    <h4 className="font-heading font-semibold m-0" style={{ fontSize: 17, color: "#0a1633", lineHeight: 1.25 }}>{a.title[lang]}</h4>
-                    <p style={{ fontSize: 13, color: "#6b7892", marginTop: 7 }}>{a.meta[lang]}</p>
-                    <span className="inline-flex items-center gap-[6px] font-medium mt-3" style={{ fontSize: 12.5, color: "#2d6bff" }}>
-                      <Icon name="collections" style={{ fontSize: 16 }} />
-                      {photos(a.images.length)}
-                    </span>
-                  </div>
-                </button>
-              );
-            })}
+            {list.map((a) => (
+              <button key={a.id} type="button" onClick={() => setOpen(a)} data-reveal className="card-proj overflow-hidden text-left cursor-pointer group" style={{ borderRadius: 14, background: "#fff" }}>
+                <div className="relative" style={{ height: "clamp(166px,18vw,194px)" }}>
+                  <Cover album={a} sizes="(max-width:780px) 100vw, 300px" minHeight="clamp(166px,18vw,194px)" />
+                  <span className="absolute inline-flex items-center gap-[6px] font-mono text-white" style={{ top: 11, left: 11, background: "rgba(8,18,42,.72)", backdropFilter: "blur(8px)", WebkitBackdropFilter: "blur(8px)", fontSize: "10.5px", letterSpacing: ".04em", padding: "5px 10px", borderRadius: 8 }}>
+                    <span style={{ width: 5, height: 5, borderRadius: "50%", background: "#2bc9ff" }} />
+                    {categoryLabel(a.category, lang)}
+                  </span>
+                  {countBadge(a.images.length)}
+                </div>
+                <div style={{ padding: "16px 18px 20px" }}>
+                  <h4 className="font-heading font-semibold m-0" style={{ fontSize: 17, color: "#0a1633", lineHeight: 1.25 }}>{a.title[lang]}</h4>
+                  <p style={{ fontSize: 13, color: "#6b7892", marginTop: 7 }}>{a.meta[lang]}</p>
+                  <span className="inline-flex items-center gap-[6px] font-medium mt-3" style={{ fontSize: 12.5, color: "#2d6bff" }}>
+                    <Icon name="collections" style={{ fontSize: 16 }} />
+                    {photos(a.images.length)}
+                  </span>
+                </div>
+              </button>
+            ))}
           </div>
         )}
       </div>
