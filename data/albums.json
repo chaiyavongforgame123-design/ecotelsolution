@@ -1,0 +1,634 @@
+{
+  "albums": [
+    {
+      "id": "life-bangkok-boulevard",
+      "category": "solar",
+      "title": {
+        "th": "Solar Cell & ESS",
+        "en": "Life Bangkok Boulevard"
+      },
+      "meta": {
+        "th": "โซลาร์ 10kW + แบตเตอรี่ 15kWh",
+        "en": "10kW solar + 15kWh battery"
+      },
+      "images": [
+        {
+          "src": "/projects/life-bangkok-boulevard/messageimage-1784005163674-0-mrk6msm2-2.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/life-bangkok-boulevard/messageimage-1784005149633-0-mrk6msm0-0.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/life-bangkok-boulevard/messageimage-1784005157045-0-mrk6msm1-1.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "srinakarin-hotel",
+      "category": "solar",
+      "title": {
+        "th": "Printing Factory Bang na",
+        "en": "Printing Factory Bang na"
+      },
+      "meta": {
+        "th": "Printing Factory Bang na",
+        "en": "Printing Factory Bang na"
+      },
+      "images": [
+        {
+          "src": "/projects/srinakarin-hotel/messageimage-1784005241018-0-mrk6pko9-1.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/srinakarin-hotel/messageimage-1784005231751-0-mrk6pko7-0.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/srinakarin-hotel/messageimage-1784005250279-0-mrk6pkoa-2.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/srinakarin-hotel/messageimage-1784005257848-0-mrk6pkob-3.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "whizdom-101",
+      "category": "network",
+      "title": {
+        "th": "Server Network Implementation",
+        "en": "Server Network Implementation"
+      },
+      "meta": {
+        "th": "Server Network Implementation",
+        "en": "Server Network Implementation"
+      },
+      "images": [
+        {
+          "src": "/projects/whizdom-101/messageimage-1784005384976-0-mrk6rn1b-1.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/whizdom-101/messageimage-1784005377591-0-mrk6rn1a-0.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "intercontinental-hotel",
+      "category": "interior",
+      "title": {
+        "th": "Whizdom",
+        "en": "Whizdom"
+      },
+      "meta": {
+        "th": "Whizdom",
+        "en": "Whizdom"
+      },
+      "images": [
+        {
+          "src": "/projects/intercontinental-hotel/messageimage-1784005462788-0-mrk6vi7d-0.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/intercontinental-hotel/messageimage-1784005468672-0-mrk6vi7e-1.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/intercontinental-hotel/messageimage-1784005474081-0-mrk6vi7f-2.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/intercontinental-hotel/messageimage-1784005502924-0-mrk6vi7g-3.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/intercontinental-hotel/messageimage-1784005508748-0-mrk6vi7h-4.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/intercontinental-hotel/messageimage-1784005515818-0-mrk6vi7i-5.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/intercontinental-hotel/messageimage-1784005536909-0-mrk6vi7j-6.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/intercontinental-hotel/messageimage-1784005541947-0-mrk6vi7j-7.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/intercontinental-hotel/messageimage-1784005546980-0-mrk6vi7k-8.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "egat-saraburi",
+      "category": "interior",
+      "title": {
+        "th": "Sukhumvit Suit",
+        "en": "Sukhumvit Suit"
+      },
+      "meta": {
+        "th": "Sukhumvit Suit",
+        "en": "Sukhumvit Suit"
+      },
+      "images": [
+        {
+          "src": "/projects/egat-saraburi/messageimage-1784005787573-0-mrk70a0c-11.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/egat-saraburi/messageimage-1784005667585-0-mrk70a02-0.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/egat-saraburi/messageimage-1784005672825-0-mrk70a04-1.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/egat-saraburi/messageimage-1784005678153-0-mrk70a04-2.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/egat-saraburi/messageimage-1784005685945-0-mrk70a06-3.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/egat-saraburi/messageimage-1784005691611-0-mrk70a06-4.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/egat-saraburi/messageimage-1784005695851-0-mrk70a07-5.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/egat-saraburi/messageimage-1784005707685-0-mrk70a09-6.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/egat-saraburi/messageimage-1784005712185-0-mrk70a09-7.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/egat-saraburi/messageimage-1784005717504-0-mrk70a0a-8.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/egat-saraburi/messageimage-1784005772638-0-mrk70a0b-9.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/egat-saraburi/messageimage-1784005779969-0-mrk70a0b-10.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/egat-saraburi/messageimage-1784005811293-0-mrk70a0d-12.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "ratchaphruek-expressway",
+      "category": "fiber",
+      "title": {
+        "th": "Fiber & Cable Solution",
+        "en": "Fiber & Cable Solution"
+      },
+      "meta": {
+        "th": "Fiber & Cable Solution",
+        "en": "Fiber & Cable Solution"
+      },
+      "images": [
+        {
+          "src": "/projects/ratchaphruek-expressway/messageimage-1784005903732-0-mrk73d2b-0.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/ratchaphruek-expressway/messageimage-1784005911293-0-mrk73d2d-1.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/ratchaphruek-expressway/messageimage-1784005917147-0-mrk73d2e-2.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/ratchaphruek-expressway/messageimage-1784005922463-0-mrk73d2f-3.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/ratchaphruek-expressway/messageimage-1784005929207-0-mrk73d2g-4.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/ratchaphruek-expressway/messageimage-1784005934841-0-mrk73d2h-5.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/ratchaphruek-expressway/messageimage-1784005940525-0-mrk73d2i-6.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns-bangna-residence",
+      "category": "comms",
+      "title": {
+        "th": "Surveillance Solution",
+        "en": "Surveillance Solution"
+      },
+      "meta": {
+        "th": "Surveillance Solution",
+        "en": "Surveillance Solution"
+      },
+      "images": [
+        {
+          "src": "/projects/ns-bangna-residence/messageimage-1784006010586-0-mrk77afg-0.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/ns-bangna-residence/messageimage-1784006016308-0-mrk77afi-1.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/ns-bangna-residence/messageimage-1784006021784-0-mrk77afj-2.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/ns-bangna-residence/messageimage-1784006029468-0-mrk77afj-3.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/ns-bangna-residence/messageimage-1784006035299-0-mrk77afl-4.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/ns-bangna-residence/messageimage-1784006040838-0-mrk77afm-5.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/ns-bangna-residence/messageimage-1784006046821-0-mrk77afn-6.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/ns-bangna-residence/messageimage-1784006054197-0-mrk77afn-7.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/ns-bangna-residence/messageimage-1784006060725-0-mrk77afo-8.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/ns-bangna-residence/messageimage-1784006067648-0-mrk77afp-9.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/ns-bangna-residence/messageimage-1784006073447-0-mrk77afq-10.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/ns-bangna-residence/messageimage-1784006079795-0-mrk77afr-11.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/ns-bangna-residence/messageimage-1784006087537-0-mrk77afs-12.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "aspire-ngamwongwan",
+      "category": "cctv",
+      "title": {
+        "th": "Condominium & Apartment",
+        "en": "Condominium & Apartment"
+      },
+      "meta": {
+        "th": "Condominium & Apartment",
+        "en": "Condominium & Apartment"
+      },
+      "images": [
+        {
+          "src": "/projects/aspire-ngamwongwan/messageimage-1784006184403-mrk78rns-0.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "alb-mrk78ust",
+      "category": "ev",
+      "title": {
+        "th": "EV Charger",
+        "en": "EV Charger"
+      },
+      "meta": {
+        "th": "EV Charger",
+        "en": "EV Charger"
+      },
+      "images": [
+        {
+          "src": "/projects/alb-mrk78ust/messageimage-1784006261525-0-mrk7au91-1.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/alb-mrk78ust/messageimage-1784006252917-0-mrk7au8z-0.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/alb-mrk78ust/messageimage-1784006269979-0-mrk7au93-2.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/alb-mrk78ust/messageimage-1784006275361-0-mrk7au95-3.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/alb-mrk78ust/messageimage-1784006285037-0-mrk7au96-4.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/alb-mrk78ust/messageimage-1784006290794-0-mrk7au97-5.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/alb-mrk78ust/messageimage-1784006296020-0-mrk7au98-6.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "alb-mrk7azb1",
+      "category": "comms",
+      "title": {
+        "th": "Solution  ทางด้าน  IT Finance ",
+        "en": "Solution  ทางด้าน  IT Finance "
+      },
+      "meta": {
+        "th": "Solution  ทางด้าน  IT Finance ",
+        "en": "Solution  ทางด้าน  IT Finance "
+      },
+      "images": [
+        {
+          "src": "/projects/alb-mrk7azb1/messageimage-1784006370673-0-mrk7fbvt-0.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/alb-mrk7azb1/messageimage-1784006378144-0-mrk7fbvw-1.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/alb-mrk7azb1/messageimage-1784006387418-0-mrk7fbvx-2.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/alb-mrk7azb1/messageimage-1784006392647-0-mrk7fbvy-3.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/alb-mrk7azb1/messageimage-1784006400753-0-mrk7fbvz-4.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/alb-mrk7azb1/messageimage-1784006412751-0-mrk7fbw0-5.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/alb-mrk7azb1/messageimage-1784006421648-0-mrk7fbw1-6.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/alb-mrk7azb1/messageimage-1784006428340-0-mrk7fbw1-7.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/alb-mrk7azb1/messageimage-1784006434658-0-mrk7fbw2-8.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/alb-mrk7azb1/messageimage-1784006451321-0-mrk7fbw3-9.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        },
+        {
+          "src": "/projects/alb-mrk7azb1/messageimage-1784006459695-mrk7fbw4-10.jpg",
+          "caption": {
+            "th": "",
+            "en": ""
+          }
+        }
+      ]
+    }
+  ]
+}
