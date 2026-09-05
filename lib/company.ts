@@ -10,8 +10,8 @@ export const company = {
   phoneDisplay: "084-945-3627",
   telHref: "tel:0849453627",
   phoneE164: "+66849453627",
-  email: "surakiet.s@ecotelsolution.com",
-  mailHref: "mailto:surakiet.s@ecotelsolution.com",
+  email: "sales@ecotelsolution.com",
+  mailHref: "mailto:sales@ecotelsolution.com",
   lineId: "@ecotel", // kept for reference; LINE buttons replaced by email on request
   lineHref: "https://line.me/R/ti/p/@ecotel",
   taxId: "0105565053128",

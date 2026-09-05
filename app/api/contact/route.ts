@@ -27,7 +27,7 @@ const SMTP_USER = process.env.SMTP_USER || "";
 const SMTP_PASS = process.env.SMTP_PASS || "";
 const SMTP_SECURE = (process.env.SMTP_SECURE ?? (SMTP_PORT === 465 ? "true" : "false")) === "true";
 const LEAD_FROM = process.env.LEAD_FROM || SMTP_USER;
-const NOTIFY_TO = (process.env.LEAD_NOTIFY_TO || "boy.x@ecotelsolution.com, surakiet.s@ecotelsolution.com").trim();
+const NOTIFY_TO = (process.env.LEAD_NOTIFY_TO || "boy.x@ecotelsolution.com, sales@ecotelsolution.com").trim();
 
 const esc = (s: string) => s.replace(/[<>&]/g, (c) => ({ "<": "&lt;", ">": "&gt;", "&": "&amp;" }[c] as string));
 
